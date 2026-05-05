@@ -1,0 +1,4 @@
+interface:
+  display_name: "COBOL to Spring Mongo"
+  short_description: "Modernize COBOL into Spring Boot and MongoDB"
+  default_prompt: "Use $cobol-to-spring-mongo to convert this mainframe COBOL program and copybook data model into Java Spring Boot code backed by MongoDB."
